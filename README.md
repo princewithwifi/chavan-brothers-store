@@ -42,7 +42,7 @@ No default user is seeded. Users must **register themselves** at `/register` on 
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/Prince000101/chavan-brothers-store.git
+git clone https://github.com/princewithwifi/chavan-brothers-store.git
 cd chavan-brothers-store
 
 # Backend
